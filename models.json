@@ -1,0 +1,68 @@
+{
+  "schema": "ado.model-lens.registry/1",
+  "note": "Work down this list. For each model the pipeline downloads the weights, derives a byte-lens from its token embeddings, feeds the fixed probe corpus through the vendored ΑΔΩ field, records model_sha256 + lens_sha256 + a fingerprint, then removes the raw weights before the next. Raw weights are NEVER committed here — only hashes and fingerprints. status: pending -> lensed (or error).",
+  "probe_corpus": "tools/probe_corpus.txt",
+  "engine": "tools/engine/omega.js (vendored byte-identical from Sites/ado.earth/ai/benchmarks/engine)",
+  "models": [
+    {
+      "id": "gpt2",
+      "hf_repo": "gpt2",
+      "params": "124M",
+      "family": "gpt2-byte-bpe",
+      "status": "lensed",
+      "model_sha256": "2814aa2f4ada2831a7cd24c6c36eb1fb882d624924a8c271066114c5e1df6ebd",
+      "lens_sha256": "f4c18b45c0f4840f859f98459a7f1187beba4b5f7ee005b615384a78f67edf1c",
+      "fingerprint_sha256": "4c12ac26da97b981e4e1789d6872a0a8af5014f5557f07b9eb18d406401c9a49"
+    },
+    {
+      "id": "gpt2-medium",
+      "hf_repo": "openai-community/gpt2-medium",
+      "params": "355M",
+      "family": "gpt2-byte-bpe",
+      "status": "pending",
+      "model_sha256": null,
+      "lens_sha256": null,
+      "fingerprint_sha256": null
+    },
+    {
+      "id": "distilgpt2",
+      "hf_repo": "distilbert/distilgpt2",
+      "params": "82M",
+      "family": "gpt2-byte-bpe",
+      "status": "pending",
+      "model_sha256": null,
+      "lens_sha256": null,
+      "fingerprint_sha256": null
+    },
+    {
+      "id": "pythia-160m",
+      "hf_repo": "EleutherAI/pythia-160m",
+      "params": "160M",
+      "family": "gpt-neox-byte-bpe",
+      "status": "pending",
+      "model_sha256": null,
+      "lens_sha256": null,
+      "fingerprint_sha256": null
+    },
+    {
+      "id": "qwen3-0.6b",
+      "hf_repo": "Qwen/Qwen3-0.6B",
+      "params": "600M",
+      "family": "qwen-byte-bpe",
+      "status": "pending",
+      "model_sha256": null,
+      "lens_sha256": null,
+      "fingerprint_sha256": null
+    },
+    {
+      "id": "all-minilm-l6-v2",
+      "hf_repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "params": "22M",
+      "family": "bert-wordpiece",
+      "status": "pending",
+      "model_sha256": null,
+      "lens_sha256": null,
+      "fingerprint_sha256": null
+    }
+  ]
+}

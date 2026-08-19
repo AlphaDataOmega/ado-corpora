@@ -1,0 +1,16 @@
+{
+  "id": "gpt2",
+  "hf_repo": "gpt2",
+  "model_sha256": "2814aa2f4ada2831a7cd24c6c36eb1fb882d624924a8c271066114c5e1df6ebd",
+  "model_weight_files": [
+    "model.safetensors"
+  ],
+  "lens_sha256": "f4c18b45c0f4840f859f98459a7f1187beba4b5f7ee005b615384a78f67edf1c",
+  "probe_corpus_sha256": "a14565141f08971747c1764cc3d0461005de6fb981d5a8126ba416bc6a589af1",
+  "omega_sha256": "ba02f47f7944738c360b2c33c526e99fe6a9d273da489dd05c210a5dfbad03c9",
+  "fingerprint_sha256": "4c12ac26da97b981e4e1789d6872a0a8af5014f5557f07b9eb18d406401c9a49",
+  "hidden": 768,
+  "vocab_size": 50257,
+  "byte_method": "byte-bpe-exact",
+  "bytes_covered": 256
+}

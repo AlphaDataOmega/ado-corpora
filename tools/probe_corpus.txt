@@ -1,0 +1,64 @@
+ADO MODEL-LENS PROBE CORPUS v1 — fixed, public-domain, CC0.
+This file is the frozen probe fed through every model's byte-lens. Do not edit it once
+lenses have been published against it: the probe_sha256 in each fingerprint pins it, and
+changing a byte here silently invalidates cross-model comparison. Sources below are all
+public domain (pre-1900) and are reproduced verbatim as a stable byte battery.
+
+--- Shakespeare, Sonnet XVIII ---
+Shall I compare thee to a summer's day?
+Thou art more lovely and more temperate:
+Rough winds do shake the darling buds of May,
+And summer's lease hath all too short a date:
+Sometime too hot the eye of heaven shines,
+And often is his gold complexion dimm'd;
+And every fair from fair sometime declines,
+By chance or nature's changing course untrimm'd;
+But thy eternal summer shall not fade
+Nor lose possession of that fair thou owest;
+Nor shall Death brag thou wander'st in his shade,
+When in eternal lines to time thou growest:
+So long as men can breathe or eyes can see,
+So long lives this and this gives life to thee.
+
+--- Shakespeare, Sonnet CXVI ---
+Let me not to the marriage of true minds
+Admit impediments. Love is not love
+Which alters when it alteration finds,
+Or bends with the remover to remove:
+O no! it is an ever-fixed mark
+That looks on tempests and is never shaken;
+It is the star to every wandering bark,
+Whose worth's unknown, although his height be taken.
+Love's not Time's fool, though rosy lips and cheeks
+Within his bending sickle's compass come;
+Love alters not with his brief hours and weeks,
+But bears it out even to the edge of doom.
+If this be error and upon me proved,
+I never writ, nor no man ever loved.
+
+--- United States Declaration of Independence, preamble (1776) ---
+When in the Course of human events, it becomes necessary for one people to dissolve the
+political bands which have connected them with another, and to assume among the powers of
+the earth, the separate and equal station to which the Laws of Nature and of Nature's God
+entitle them, a decent respect to the opinions of mankind requires that they should
+declare the causes which impel them to the separation.
+
+We hold these truths to be self-evident, that all men are created equal, that they are
+endowed by their Creator with certain unalienable Rights, that among these are Life,
+Liberty and the pursuit of Happiness. That to secure these rights, Governments are
+instituted among Men, deriving their just powers from the consent of the governed.
+
+--- Aesop, The North Wind and the Sun (public-domain translation) ---
+The North Wind and the Sun disputed as to which was the more powerful, and agreed that he
+should be declared the victor who could first strip a wayfaring man of his clothes. The
+North Wind first tried his power, and blew with all his might, but the keener his blasts,
+the closer the traveller wrapped his cloak around him, until at last, resigning all hope
+of victory, the Wind called upon the Sun to see what he could do. The Sun suddenly shone
+out with all his warmth. The traveller no sooner felt his genial rays than he took off one
+garment after another, and at last, fairly overcome with heat, undressed and bathed in a
+stream that lay in his path. Persuasion is better than force.
+
+--- byte coverage battery (fixed) ---
+The quick brown fox jumps over the lazy dog. 0123456789 !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+Pack my box with five dozen liquor jugs. THE FIVE BOXING WIZARDS JUMP QUICKLY.
+Sphinx of black quartz, judge my vow. How vexingly quick daft zebras jump!
