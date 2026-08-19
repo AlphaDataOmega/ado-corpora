@@ -1,0 +1,10 @@
+# NEVER commit raw model weights or the raw derived lens tensors — only fingerprints
+# and hashes are public here.
+tools/.lens_work/
+*.lens.bin
+*.safetensors
+*.bin
+*.pt
+*.gguf
+__pycache__/
+*.pyc
